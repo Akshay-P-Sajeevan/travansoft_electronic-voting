@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Ballot box with voting hand -->
+  <ellipse cx="200" cy="220" rx="90" ry="20" fill="url(#vlg1)" opacity="0.9"/>
+  <path d="M110 220v-100c0-22 18-40 40-40h100c22 0 40 18 40 40v100" fill="url(#vlg2)" opacity="0.95"/>
+  <rect x="130" y="120" width="140" height="80" rx="6" fill="rgba(255,255,255,0.2)"/>
+  <!-- Hand dropping ballot -->
+  <path d="M200 55c0-15 12-27 27-27s27 12 27 27v40l-54 54-54-54V55z" fill="url(#vlg3)"/>
+  <path d="M185 95l15 15 30-30" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <defs>
+    <linearGradient id="vlg1" x1="110" y1="220" x2="290" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#334155"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="vlg2" x1="110" y1="80" x2="290" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="vlg3" x1="173" y1="28" x2="254" y2="109" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+</svg>
